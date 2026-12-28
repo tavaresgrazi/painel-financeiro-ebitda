@@ -2,13 +2,17 @@
 
 Aplicação interativa de Business Intelligence desenvolvida para análise de desempenho financeiro, acompanhamento de indicadores e apoio à tomada de decisão gerencial.
 
-O projeto surgiu a partir de um relatório financeiro desenvolvido em Power BI durante a graduação em Sistemas de Informação e evoluiu para uma aplicação web utilizando HTML, CSS e JavaScript, incorporando recursos de análise, simulação de cenários e um agente de consulta financeira.
+O projeto surgiu a partir de um relatório financeiro desenvolvido em Power BI durante a graduação em Sistemas de Informação e evoluiu para uma aplicação web utilizando HTML, CSS e JavaScript, incorporando recursos de análise, simulação de cenários e o protótipo de um agente de consulta financeira.
 
 **[Acessar demonstração do projeto](https://tavaresgrazi.github.io/painel-financeiro-ebitda/)**
 
 ![Tela de análise geral](imagens/analise-geral.png)
 
 > **Nota:** Projeto desenvolvido para fins acadêmicos e demonstrativos. Os dados são fictícios e a empresa Nexa Serviços Empresariais não existe.
+
+> **Protótipo:** O agente de consulta demonstra como um assistente pode funcionar dentro de um painel de BI. Nesta versão, ele responde por regras e cálculos sobre os dados, sem usar um modelo de IA.
+
+> **Responsivo:** O painel pode ser usado no computador, no tablet e no celular. [Ver telas no celular](#versão-mobile).
 
 ## Objetivo do projeto
 
@@ -37,17 +41,29 @@ O painel conta com sete módulos de análise:
 - Simulação de cenários com alterações independentes de receita, custos e despesas.
 - Análise contextual da tela selecionada por meio do agente de consulta.
 - Geração de relatórios executivos, com opção de copiar o conteúdo ou salvar em PDF.
-- Interface responsiva, adaptada para computadores e dispositivos móveis.
+- Interface responsiva, adaptada para computadores, tablets e celulares.
 
 A base de dados contempla o período de janeiro de 2025 a agosto de 2026.
 
-## Agente de consulta financeira
+## Versão mobile
+
+![Análise geral, simulador e agente de consulta na versão para celular](imagens/celular.png)
+
+O painel é responsivo e mantém os sete módulos, os filtros, o simulador e o agente em telas menores. No celular:
+
+- os indicadores são reorganizados em duas colunas;
+- os gráficos são redesenhados na largura da tela;
+- as tabelas que não cabem viram listas: ao tocar em uma linha, os demais valores aparecem.
+
+Para testar, basta abrir a [demonstração](https://tavaresgrazi.github.io/painel-financeiro-ebitda/) no navegador do celular, sem instalar nada.
+
+## Agente de consulta financeira (protótipo)
 
 ![Agente de consulta financeira](imagens/agente.png)
 
-Um dos diferenciais do projeto é o agente de consulta integrado ao painel, desenvolvido para facilitar o acesso às informações financeiras e reduzir o tempo necessário para localizar e interpretar indicadores.
+O agente de consulta é um **protótipo**. A proposta é demonstrar como um assistente integrado ao painel pode ajudar gestores a obter respostas rápidas e orientar quem ainda não conhece a localização das informações.
 
-O agente permite realizar consultas em linguagem natural, considerando os dados disponíveis e os filtros aplicados no painel.
+É possível escolher perguntas prontas ou digitar consultas simples. As respostas consideram os dados disponíveis e os filtros aplicados no painel.
 
 **Exemplos de consultas:**
 
@@ -58,6 +74,14 @@ O agente permite realizar consultas em linguagem natural, considerando os dados 
 | Localização de informações | Onde encontro os gastos por conta? |
 | Simulações | Qual seria o resultado se os custos caíssem 3%? |
 | Conceitos financeiros | O que significa EBITDA? |
+
+### Escopo do protótipo
+
+| Nesta versão | Possível evolução |
+|---|---|
+| Perguntas prontas e consultas por palavras-chave | Interpretação de perguntas livres com um modelo de IA |
+| Respostas calculadas com os dados do painel | Análises mais elaboradas, com contexto da conversa |
+| Base de dados fictícia incluída na página | Conexão com uma base de dados real |
 
 ### Funcionamento e integração com IA
 
